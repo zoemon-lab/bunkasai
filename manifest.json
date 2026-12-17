@@ -1,0 +1,27 @@
+{
+  "name": "ブンカサイ｜文化祭の発表タイムテーブル・場所・係",
+  "short_name": "ブンカサイ",
+  "description": "企画：名前・団体（学級・部活・有志）・種類（ステージ／展示／模擬店）・場所・時間（分）・入れかえ（準備・片付けの分）・出る人（名簿）・必要なもの（マイク本数・音源・照明）。ステージ：順番を並べかえると開始時刻を自動で計算（休けい・昼も入れら",
+  "id": "/bunkasai/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#c026d3",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
